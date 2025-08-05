@@ -1,0 +1,49 @@
+program :01
+
+
+Write a Python program to find the longest word in a sentence
+Example 1:
+Input: sentence = "I love programming in Python"
+Output: "programming"
+Explanation: The sentence contains the words "I", "love", "programming", "in", and
+"Python". Among these, "programming" has the most letters (11 characters), so it is returned
+as the longest word.
+Example 2:
+Input: sentence = "Data science is fun and challenging"
+Output: "challenging"
+Explanation: The words in the sentence are "Data", "science", "is", "fun", "and",
+"challenging". The word "challenging" has the greatest length (11 characters), so it is returned
+as the longest word
+
+
+
+
+
+
+
+
+program:02:
+Given a string s consisting of only lowercase English letters, compress the string using
+the following rule:
+Replace consecutive repeated characters with the character followed by the
+number of times it appears consecutively.
+Example 1:
+Input: s = "aaabbcc"
+Output: "a3b2c2"
+Explanation:
+'a' appears 3 times → "a3"
+'b' appears 2 times → "b2"
+'c' appears 2 times → "c2"
+So the compressed string is: "a3b2c2"
+Example 2:
+Input: s = "abcd"
+Output: "a1b1c1d1"
+Explanation:
+Each character is unique and appears only once:
+"a" → "a1"
+"b" → "b1"
+"c" → "c1"
+"d" → "d1"
+So the compressed string is: "a1b1c1d1"
+[1:07 PM] Vagdevi Marisetti
+1st one is easy,2nd is medium
